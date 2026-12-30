@@ -1,0 +1,15 @@
+Debug/
+Release/
+build/
+.metadata/
+
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+*.cyclo
+*.log
