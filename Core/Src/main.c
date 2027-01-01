@@ -109,7 +109,7 @@ int main(void)
 	  HAL_ADC_Start(&hadc1);
 
 	  if(HAL_ADC_PollForConversion(&hadc1, 100) == HAL_OK){
-		  value = HAL_ACD_GetValue(&hadc1);
+		  value = HAL_ADC_GetValue(&hadc1);
 	  }
 	  HAL_ADC_Stop(&hadc1);
     /* USER CODE END WHILE */
